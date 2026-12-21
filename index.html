@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gouri Jayan</title>
+<meta name="description" content="Portfolio of Gouri Jayan, an engineering student in Bengaluru working across product, design and data.">
+<meta property="og:title" content="Gouri Jayan">
+<meta property="og:description" content="Portfolio: product, design and data.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23f7bccd'/%3E%3Cg fill='%23e2432d'%3E%3Ccircle cx='16' cy='9' r='5'/%3E%3Ccircle cx='22.7' cy='13.8' r='5'/%3E%3Ccircle cx='20' cy='21.7' r='5'/%3E%3Ccircle cx='12' cy='21.7' r='5'/%3E%3Ccircle cx='9.3' cy='13.8' r='5'/%3E%3C/g%3E%3Ccircle cx='16' cy='16' r='4' fill='%234b1028'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light;--pink:#f7bccd;--rose:#ee8fab;--blush:#fdeaf0;--plum:#4b1028;--red:#e2432d;--deep:#c8321e;--gap:clamp(56px,8vw,104px)}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+body{margin:0;background:var(--blush);color:var(--plum);font:17px/1.5 "Familjen Grotesk",Helvetica,Arial,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul,ol,dl,dd,figure{margin:0;padding:0}
+h1,h2{font-weight:500;letter-spacing:-.025em;line-height:1.05;text-wrap:balance}
+h1{font-size:clamp(36px,5.2vw,60px)}
+h1:focus{outline:0}
+h2{font-size:clamp(30px,3.8vw,46px)}
+h3{font-size:inherit;font-weight:600}
+a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:3px}
+a:focus-visible{outline:3px solid var(--plum);outline-offset:4px}
+svg{display:block;width:100%}
+svg text{font-family:"Familjen Grotesk",Helvetica,Arial,sans-serif}
+.in{max-width:1240px;margin:auto;padding-inline:max(5vw,18px)}
+.pad{padding-block:var(--gap)}
+.more{display:inline-flex;align-items:center;min-height:44px;margin-top:14px;font-weight:600}
+.pink{background:var(--pink)}
+
+header{background:var(--pink)}
+header .in{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0 24px;padding-top:12px}
+header a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}
+header a:hover,header a[aria-current]{text-decoration:underline;text-decoration-thickness:2px}
+#logo{font-weight:600;text-decoration:none}
+nav{display:flex;gap:clamp(14px,2vw,24px)}
+
+.top{background:var(--pink);position:relative}
+.top::after{content:"";position:absolute;inset:auto 0 0;height:clamp(64px,9vw,120px);background:var(--rose)}
+.top .in{position:relative;z-index:1}
+.lead{padding-block:clamp(36px,6vw,76px) clamp(44px,6vw,80px)}
+.lead p{margin-top:18px;max-width:36em;font-size:19px}
+
+.bars{display:grid;gap:12px;margin-top:32px}
+.bars div{display:grid;grid-template-columns:9em minmax(0,1fr) 5.5em;gap:14px;align-items:center}
+.bars i{display:block;height:30px;background:var(--rose)}
+.bars .s{font-weight:600}.bars .s i{background:var(--red)}
+.bars b{font-weight:inherit;text-align:right;font-variant-numeric:tabular-nums}
+.rows{margin-top:28px}
+.rows div{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:4px 28px;padding-block:18px;border-top:1px solid var(--rose)}
+.rows h3 span{font-weight:400}.rows p{max-width:36em}
+.next{margin-top:var(--gap)}
+code{font:inherit;background:#fff;padding:4px 8px;overflow-wrap:anywhere}
+img{display:block;width:100%;height:auto}
+.intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);align-items:end}
+.intro div{align-self:center;padding-bottom:clamp(64px,9vw,120px)}
+.intro p{margin-top:20px;max-width:27em}
+.dash p{margin-top:18px;max-width:30em}
+.dash{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:clamp(24px,4vw,56px);align-items:start;padding-block:clamp(36px,5vw,64px) var(--gap)}
+.dash figure{max-width:700px;width:100%;justify-self:end}
+.lead .sub{margin-top:clamp(32px,4vw,52px);max-width:16em}
+.lead .story p{font-size:17px;margin:0}
+.lead .res{font-size:clamp(34px,5vw,58px);font-weight:500;letter-spacing:-.025em;line-height:1.05;margin-top:28px}
+.uni{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,3fr) minmax(0,3fr);gap:clamp(18px,3vw,40px);align-items:center;padding-block:clamp(28px,4vw,56px) var(--gap)}
+.uni p{margin-top:18px;max-width:30em}.uni img:last-child{margin-top:16%}
+.shots{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:36px clamp(16px,2.6vw,36px);margin-top:36px}
+.dots{margin-top:18px;padding-left:1.2em}.dots li{padding-block:4px}.dots li::marker{color:var(--red)}
+summary{display:flex;justify-content:space-between;align-items:center;min-height:60px;margin-top:28px;border-block:1px solid var(--plum);font-size:20px;font-weight:600;cursor:pointer;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:32px;font-weight:400;line-height:1}
+details[open] summary::after{content:"\2212"}
+summary:hover{text-decoration:underline;text-underline-offset:.2em}
+summary:focus-visible{outline:3px solid var(--plum);outline-offset:4px}
+.story{margin-top:0}.story div:first-child{border-top:0}
+.lead .conf{font-size:15px}
+figcaption{margin-top:12px;font-size:15px;max-width:40em}
+.skills{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:30px clamp(24px,5vw,72px);margin-top:32px}
+.skills dt{font-size:22px;font-weight:600}
+
+footer{background:var(--rose)}
+footer .in{padding-block:var(--gap) 24px}
+footer h2{font-size:clamp(20px,3.6vw,42px);margin-top:12px;overflow-wrap:anywhere}
+footer ul{list-style:none;display:flex;flex-wrap:wrap;gap:0 24px;margin-top:clamp(36px,6vw,72px)}
+footer li{display:flex;align-items:center;min-height:44px}
+footer li:first-child{margin-right:auto}
+
+@media(max-width:620px){
+ .intro,.dash{grid-template-columns:minmax(0,1fr)}
+ .intro div{padding:36px 0 4px}
+ .intro svg{max-width:400px;margin-left:auto}
+ .uni{grid-template-columns:repeat(2,minmax(0,1fr))}.uni div{grid-column:1/-1}
+ .shots,.skills{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .bars div{grid-template-columns:minmax(0,1fr) auto;gap:2px 12px}
+ .bars i{grid-area:2/1/3/3;height:22px}
+ .rows div{grid-template-columns:minmax(0,1fr)}
+}
+</style>
+</head>
+<body>
+<header><div class="in"><a id="logo" href="#home">Gouri Jayan</a><nav><a href="#achievements">Achievements</a><a href="#about">About</a></nav></div></header>
+
+<main>
+<article id="p-home">
+<div class="top"><div class="in"><div class="intro">
+<div>
+<h1 tabindex="-1">Hi, I’m Gouri. I find where people get stuck, then test ways to fix it.</h1>
+<p>I’m an engineering student in Bengaluru working across product, design and data.</p>
+<a class="more" href="#achievements">See my work</a>
+</div>
+<svg viewBox="0 0 640 640" role="img" aria-label="Cut-paper flowers in a striped vase, with a pear and a clementine">
+<defs>
+<path id="pt" d="M0 6C-50-14-70-88-26-106C-12-112-6-100 2-101C14-103 22-112 36-100C70-72 44-12 0 6Z"/>
+<g id="fl"><use href="#pt"/><use href="#pt" transform="rotate(74)"/><use href="#pt" transform="rotate(143) scale(.95)"/><use href="#pt" transform="rotate(217)"/><use href="#pt" transform="rotate(289) scale(1.04)"/></g>
+<g id="fold" fill="none" stroke-width="3" stroke-linecap="round"><path d="M4-34C8-52 4-66 9-80M34-12C50-18 62-14 78-22M24 28C32 44 44 50 48 66M-24 28C-30 44-42 50-48 64M-34-10C-52-16-62-12-78-20"/></g>
+<g id="eye"><circle r="21" fill="#4b1028"/><g fill="#4b1028"><circle cx="0" cy="-32" r="4"/><circle cx="21" cy="-24" r="3.5"/><circle cx="32" cy="-3" r="4"/><circle cx="24" cy="21" r="3.5"/><circle cx="2" cy="32" r="4"/><circle cx="-21" cy="24" r="3.5"/><circle cx="-32" cy="2" r="4"/><circle cx="-23" cy="-22" r="3.5"/></g></g>
+<path id="vs" d="M250 352H378C374 392 424 420 424 492C424 552 392 590 366 598H262C236 590 204 552 204 492C204 420 254 392 250 352Z"/>
+<clipPath id="vc"><use href="#vs"/></clipPath>
+<path id="pr" d="M500 446C526 444 530 470 534 492C540 518 566 528 564 560C562 592 536 602 504 602C470 602 446 590 446 558C446 528 470 518 474 490C477 468 478 448 500 446Z"/>
+<clipPath id="pc"><use href="#pr"/></clipPath>
+</defs>
+<g fill="#d96f90"><path d="M262 598H366C450 597 570 602 618 615C628 621 616 627 590 628C480 630 330 622 262 598Z"/><ellipse cx="150" cy="605" rx="74" ry="9"/></g>
+<g fill="none" stroke="#6d7436" stroke-width="9" stroke-linecap="round"><path d="M300 372C296 300 250 270 206 214M318 372C322 280 330 220 352 130M336 372C352 320 420 310 474 268M308 372C290 330 200 350 128 336"/></g>
+<g fill="#6d7436"><path d="M330 268C376 262 408 232 412 190C366 192 334 220 330 268Z"/><path d="M262 290C254 332 218 348 172 340C182 304 216 280 262 290Z" fill="#59602a"/><path d="M372 322C410 356 452 362 494 342C468 308 416 296 372 322Z" fill="#59602a"/></g>
+<g transform="translate(198 206) rotate(-14) scale(1.12)"><use href="#fl" fill="#fff3f5"/><use href="#fold" stroke="#f3c6d3"/><use href="#eye"/></g>
+<g transform="translate(364 116) rotate(18) scale(1.02)"><use href="#fl" fill="#e2432d"/><use href="#fold" stroke="#b92f1d"/><use href="#eye"/></g>
+<g transform="translate(490 264) rotate(40) scale(.88)"><use href="#fl" fill="#dd5a83"/><use href="#fold" stroke="#b93c66"/><use href="#eye"/></g>
+<g transform="translate(112 332) rotate(-50) scale(.46)"><use href="#fl" fill="#e2432d"/><use href="#eye"/></g>
+<use href="#vs" fill="#fff3f5"/>
+<g clip-path="url(#vc)"><g fill="none" stroke="#e2432d" stroke-width="17"><path d="M190 446C260 462 370 462 440 446M190 490C260 508 370 508 440 490M190 534C260 552 370 552 440 534"/></g><path d="M344 340C340 400 392 420 390 492C388 560 362 590 330 604H450V340Z" fill="#4b1028" opacity=".13"/></g>
+<use href="#pr" fill="#efc65a"/><path clip-path="url(#pc)" d="M508 440C520 500 540 530 532 562C526 590 500 600 480 606H580V440Z" fill="#d29b35"/>
+<path d="M500 448C500 430 506 420 516 412" fill="none" stroke="#4b1028" stroke-width="6" stroke-linecap="round"/>
+<circle cx="134" cy="556" r="48" fill="#ef6a3a"/><path d="M150 511A48 48 0 0 1 108 596C146 590 168 556 150 511Z" fill="#cf4a22"/><path d="M132 512C140 494 160 488 178 494C172 512 152 520 132 512Z" fill="#6d7436"/>
+</svg>
+</div></div></div>
+
+</article>
+
+<article id="p-subscript" hidden>
+<div class="pink"><div class="in dash">
+<div><h1 tabindex="-1">SubScript</h1>
+<p>It reads a bank statement and finds the payments that repeat every month. I made it with Python, Pandas, MySQL and Power BI.</p>
+<p>On a 2025 statement with 826 transactions, it found four: Netflix, Spotify, Google and a gym. Together they cost ₹1,548 a month.</p>
+<a class="more" href="https://github.com/gouriijayan/SubScript">Code on GitHub</a></div>
+<figure><img src="subscript-dashboard.png" width="664" height="529" alt="Power BI dashboard with total spending of 891K, income of 738K, charts of spending by category, merchant and month, and a table of four detected subscriptions">
+<figcaption>The Power BI dashboard</figcaption></figure>
+</div></div>
+
+<section class="in pad">
+<h2>How it recognises Netflix</h2>
+<div class="rows ex">
+<div><h3>The statement says</h3><p><code>05-01-2025 &nbsp; UPI/NETFLIX.COM &nbsp; 649</code></p></div>
+<div><h3>It tidies the name</h3><p>“UPI/NETFLIX.COM” becomes “Netflix”, so every payment to the same place groups together.</p></div>
+<div><h3>It looks at the gaps</h3><p>There are 12 Netflix payments, on the 5th of every month. That’s 30.4 days apart on average.</p></div>
+<div><h3>It decides</h3><p>At least three payments, 25 to 35 days apart on average, counts as a subscription. Netflix does. Swiggy doesn’t, with 64 orders less than a week apart on average.</p></div>
+</div>
+</section>
+
+<section class="pink"><div class="in pad">
+<h2>Where the money went in 2025</h2>
+<p style="margin-top:16px;max-width:36em">Subscriptions came to ₹18,576 of ₹8,90,562, about 2%.</p>
+<div class="bars" id="bars"></div>
+</div></section>
+</article>
+
+<article id="p-universe" hidden>
+<div class="pink"><div class="in uni">
+<div><h1 tabindex="-1">UniVerse</h1>
+<p>One app for everything a student does on campus, from finding the next class to ordering lunch.</p>
+<p>I studied how campus life works now and where students get frustrated, then planned the features with my team. I designed the flow in Figma, which was later turned into the working model shown below. It was shortlisted for the final round of the AICTE Yukti challenge.</p></div>
+<img src="universe-home.png" width="426" height="858" alt="UniVerse home screen with the next class, attendance, deadlines and shortcuts to campus services">
+<img src="universe-tools.png" width="426" height="858" alt="Tools and Services screen with tiles for results, cafeteria, library, documents, room booking and outpass">
+</div></div>
+<section class="in pad">
+<h2>A few of the screens</h2>
+<div class="shots">
+<figure><img src="universe-cafeteria.png" width="426" height="858" alt="Campus Cafeteria screen with food categories, two snacks with prices, and a cart button"><figcaption><strong>Cafeteria</strong><br>Browse the menu and order food.</figcaption></figure>
+<figure><img src="universe-notifications.png" width="426" height="858" alt="Notifications screen showing a cancelled class, an assignment due, an event registration and a new grade"><figcaption><strong>Notifications</strong><br>Cancelled classes, deadlines, events and grades in one list.</figcaption></figure>
+<figure><img src="universe-event.png" width="426" height="858" alt="Event page for Hackathon 2025 with date, time, venue, description and a Register Now button"><figcaption><strong>Events</strong><br>See the details and register.</figcaption></figure>
+<figure><img src="universe-club.png" width="426" height="858" alt="Club Settings screen with membership, privacy and notification options"><figcaption><strong>Club settings</strong><br>Where club admins manage members and privacy.</figcaption></figure>
+</div>
+</section>
+</article>
+
+<article id="p-achievements" hidden>
+<div class="pink"><div class="in lead">
+<h1 tabindex="-1">Porter</h1>
+<p>Business intern, July to December 2026</p>
+<h2 class="sub">Getting truck partners to bring their friends</h2>
+<p>A Porter partner can refer a friend who drives, and earns a reward once that friend signs up and completes enough trips. My job was to find out why more referrals weren’t making it to the end, and fix what I could.</p>
+<p class="res">Referrals went up 54%.</p>
+<details id="porter-story"><summary>How I did it</summary>
+<div class="rows story">
+<div><h3>Looking at what was already there</h3><p>I started with how referrals worked at the time, what competitor platforms were doing, and how different cities promoted the programme.</p></div>
+<div><h3>Asking people</h3><p>Then I ran surveys. I spoke to people who refer, people who had been referred, people who never refer, and partners on competitor platforms. I also compared very active referrers with less active ones.</p></div>
+<div><h3>Finding the breaks</h3><p>I mapped the journey as a seven-stage funnel and used the surveys, along with data I pulled from Snowflake with SQL, to see where partners dropped off.</p></div>
+<div><h3>Testing fixes</h3><p>I designed and ran three A/B tests over three months in Nashik, Nagpur and Aurangabad. I made the creatives in Canva, in Hindi and Marathi, and sent them as push notifications and in-app banners. 70% of partners were in the test group and 30% in the control group.</p></div>
+<div><h3>Push or banner?</h3><p>I compared the trade-offs between the two. Push notifications worked better, with a higher click-through rate.</p></div>
+</div>
+<p class="conf">The creatives are confidential to Porter, so they aren’t shown here.</p>
+</details>
+</div></div>
+
+<section class="in pad">
+<h2>Projects</h2>
+<div class="rows">
+<div><h3><a href="#universe">UniVerse</a></h3><p>An AI-powered platform for running a campus. I studied how students and staff work now, and planned features with the team. It was shortlisted for the final round of the AICTE Yukti challenge. <a href="#universe">See the app</a></p></div>
+<div><h3><a href="#subscript">SubScript</a></h3><p>Finds recurring payments in a bank statement. <a href="#subscript">See how it works</a></p></div>
+<div><h3>User behaviour dashboard</h3><p>I went through 3,200+ simulated interactions to find where people leave, then compared changes to the flow.</p></div>
+<div><h3>Pharmacy stock system</h3><p>One database for 200+ products across five branches. In a backtest on past data, a different way of allocating stock improved revenue realization by about 18%.</p></div>
+</div>
+
+<h2 class="next">Before Porter</h2>
+<div class="rows">
+<div><h3>Infab Semiconductors<br><span>June 2026</span></h3><p>I designed the state machine and class diagram for pressure controller software, including what it does when something fails. I also specified how it talks to a PC and a CAN joystick.</p></div>
+<div><h3>Central Manufacturing Technology Institute<br><span>June to July 2025</span></h3><p>I analysed sensor and valve data from a mass flow controller prototype to track down inconsistent readings.</p></div>
+</div>
+
+<h2 class="next">Extracurriculars</h2>
+<ul class="dots">
+<li>General Secretary, IEEE Robotics and Automation Society</li>
+<li>Marketing Head, IEEE Photonics Society</li>
+<li>Marketing team member, Club Potentia</li>
+</ul>
+</section>
+</article>
+
+<article id="p-about" hidden>
+<div class="pink"><div class="in lead"><h1 tabindex="-1">About me</h1>
+<p>I study Electronics and Computer Engineering at Manipal Institute of Technology, Bengaluru. I graduate in 2027, and my CGPA is 9.1.</p>
+<p>My internships started with sensors and controllers, and the latest one was in business. This site is pink because I like pink.</p>
+</div></div>
+<section class="in pad">
+<h2>What I use</h2>
+<dl class="skills">
+<div><dt>Design and product</dt><dd>Figma, Notion, user journey mapping, funnel analysis, A/B testing</dd></div>
+<div><dt>Data</dt><dd>SQL (Snowflake, MySQL), Python (Pandas, NumPy), Power BI, Excel, Google Analytics, Matplotlib</dd></div>
+<div><dt>Web</dt><dd>HTML, CSS, JavaScript, React, Node.js, Express</dd></div>
+<div><dt>Engineering</dt><dd>C/C++, MATLAB/Simulink, Arduino IDE, Keil, LTSpice, OrCAD, Creo Parametric</dd></div>
+</dl>
+</section>
+</article>
+</main>
+
+<footer><div class="in">
+<p>Email me</p>
+<h2><a href="mailto:gourijayan00@gmail.com">gourijayan00@gmail.com</a></h2>
+<ul><li>Bengaluru, India</li><li><a href="https://www.linkedin.com/in/gouri-jayan-0910492b4/">LinkedIn</a></li><li><a href="https://github.com/gouriijayan">GitHub</a></li></ul>
+</div></footer>
+
+
+<script>{
+const spend=[['Shopping',227248],['Cash withdrawals',158020],['Food',145084],['Groceries',139039],['Bills',115658],['Transport',86937],['Subscriptions',18576]];
+document.getElementById('bars').innerHTML=spend.map(([n,v])=>`<div${n=='Subscriptions'?' class="s"':''}><span>${n}</span><i style="width:${v/2272.48}%"></i><b>₹${v.toLocaleString('en-IN')}</b></div>`).join('');
+const pages=['home','universe','subscript','achievements','about'];
+const show=first=>{
+  const p=pages.includes(location.hash.slice(1))?location.hash.slice(1):'home';
+  for(const x of pages)document.getElementById('p-'+x).hidden=x!=p;
+  for(const a of document.querySelectorAll('header a'))a.hash=='#'+(p=='subscript'||p=='universe'?'achievements':p)?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current');
+  if(!first){scrollTo(0,0);document.querySelector('#p-'+p+' h1').focus({preventScroll:true})}
+};
+addEventListener('hashchange',()=>show());show(true);
+}</script>
+</body>
+</html>
